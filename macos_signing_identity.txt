@@ -1,2 +1,3 @@
-# The certificate Nexa desktop releases are signed with, as a SHA-1 fingerprint.
-# No certificate is pinned: releases are signed ad hoc, without an Apple Developer ID.
+# The certificate Nexa desktop releases are signed with ("Nexa Release Signing",
+# self-signed, not an Apple Developer ID), as a SHA-1 fingerprint.
+ee4d6fc491010185fddcacf8522919f1e8999d89

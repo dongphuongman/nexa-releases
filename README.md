@@ -7,12 +7,13 @@ Downloads of the Nexa desktop app. The packages for each version are under
 
 ## Install on macOS
 
-Packages are for Macs with Apple silicon. They are not signed with an Apple
-Developer ID, so macOS refuses a copy downloaded in a browser until you allow it
-in **System Settings → Privacy & Security**.
+Packages are for Macs with Apple silicon. They are signed with Nexa's own
+certificate, not with an Apple Developer ID, so macOS refuses a copy downloaded
+in a browser until you allow it in **System Settings → Privacy & Security**.
 
 The install script downloads the latest package, checks its SHA-256 against the
-`SHA256SUMS` file of the release, copies `Nexa.app` to `/Applications` and removes
+`SHA256SUMS` file of the release and its signature against the certificate in
+`macos_signing_identity.txt`, copies `Nexa.app` to `/Applications` and removes
 the quarantine flag from that app:
 
 ```bash
